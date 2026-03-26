@@ -56,6 +56,9 @@ const Navbar = () => {
               <a href="#education" className="nav-link">
                 <BookOpen className="nav-icon" /> EDU
               </a>
+              <a href="#achievements" className="nav-link">
+                <Award className="nav-icon" /> ACHV
+              </a>
               <a href="#social" className="nav-link">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="nav-icon">
                   <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
@@ -75,7 +78,7 @@ const Navbar = () => {
               <a href="https://www.linkedin.com/in/muppalacharankumar/" target="_blank" rel="noopener noreferrer" className="social-link">
                 <Linkedin className="social-icon" />
               </a>
-              <a href="https://drive.google.com/file/d/1vYt7gpPwxBeQuMBdOhFqK_FqtypIVgZZ/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="social-link" title="Resume">
+              <a href="https://drive.google.com/file/d/15i-meLDPfFOOhAesW-lrwl_hR3Y37_4q/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="social-link" title="Resume">
                 <Download className="social-icon" />
               </a>
             </div>

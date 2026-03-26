@@ -17,6 +17,7 @@ const getImageUrl = (url) => {
 };
 import { Award, BookOpen, FileBadge, Code, Linkedin } from 'lucide-react';
 import './ResumeSections.css';
+import Achievements from './Achievements';
 
 const educationsData = [
   {
@@ -389,6 +390,8 @@ const ResumeSections = () => {
           </div>
         </div>
       </section>
+
+      <Achievements />
 
       {/* Education Section */}
       <section id="education" className="resume-section section-container">
